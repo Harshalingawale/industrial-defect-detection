@@ -3,6 +3,7 @@
 > Automated visual quality inspection for manufacturing assembly lines — two complementary approaches: **deep anomaly detection (PatchCore)** and **classical computer vision (SSIM)**.
 
 <p align="left">
+  <img src="https://github.com/Harshalingawale/industrial-defect-detection/actions/workflows/ci.yml/badge.svg" alt="CI" />
   <img src="https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/PyTorch-DL-EE4C2C?logo=pytorch&logoColor=white" />
   <img src="https://img.shields.io/badge/OpenCV-CV-5C3EE8?logo=opencv&logoColor=white" />
