@@ -6,7 +6,7 @@ numpy<2
 # Classical CV (SSIM)
 opencv-python>=4.8
 scikit-image>=0.22
-pillow>=10.0
+pillow>=12.2.0
 # Common
 pandas>=2.0
 scipy>=1.10
