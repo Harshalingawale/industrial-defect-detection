@@ -1,7 +1,7 @@
 # Deep anomaly detection (PatchCore)
 torch>=2.0
 torchvision>=0.15
-faiss-cpu>=1.7.4
+faiss-cpu>=1.14.2
 numpy<2
 # Classical CV (SSIM)
 opencv-python>=4.8
