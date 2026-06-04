@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.DS_Store
+*.log
+# detector outputs
+**/patchcore_output/
+**/review/
+**/blur/
+*.csv
+memory_bank.faiss
