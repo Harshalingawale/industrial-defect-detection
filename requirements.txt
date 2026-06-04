@@ -1,5 +1,5 @@
 # Deep anomaly detection (PatchCore)
-torch>=2.0
+torch>=2.12.0
 torchvision>=0.15
 faiss-cpu>=1.7.4
 numpy<2
