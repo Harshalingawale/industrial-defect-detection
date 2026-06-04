@@ -10,4 +10,4 @@ pillow>=10.0
 # Common
 pandas>=2.0
 scipy>=1.10
-tqdm>=4.65
+tqdm>=4.67.3
